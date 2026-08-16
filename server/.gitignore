@@ -1,0 +1,5 @@
+node_modules
+.env
+.dev-api-port
+*.log
+temp_products.json

@@ -1,0 +1,49 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Written by server in dev so Vite can proxy to the actual API port
+server/.dev-api-port
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Environment variables
+.env
+.env.*
+!.env.example
+server/.env
+server/.env.*
+!server/.env.example
+# Documentation / temporary files
+CHATBOT_DELIVERY_SUMMARY.md
+CHATBOT_FILES.md
+CHATBOT_IMPLEMENTATION.md
+CHATBOT_QUICK_START.md
+CHATBOT_README.md
+CHATBOT_UI_GUIDE.md
+README_CHATBOT.md
+SmartMart_Project_Report.rtf
+fix_categories.py
+test-chatbot.js
+
+*.tmp
+server/temp_seed.js

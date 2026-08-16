@@ -1,0 +1,30 @@
+<svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="smartmartBg" x1="36" y1="28" x2="220" y2="228" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7C2AE8"/>
+      <stop offset="1" stop-color="#FF2D73"/>
+    </linearGradient>
+    <linearGradient id="smartmartLeaf" x1="147" y1="73" x2="192" y2="130" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#74E38C"/>
+      <stop offset="1" stop-color="#10B981"/>
+    </linearGradient>
+    <filter id="shadow" x="20" y="16" width="216" height="224" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+      <feOffset dy="10"/>
+      <feGaussianBlur stdDeviation="10"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.188235 0 0 0 0 0.0627451 0 0 0 0 0.372549 0 0 0 0.2 0"/>
+      <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_0_1"/>
+      <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_0_1" result="shape"/>
+    </filter>
+  </defs>
+
+  <g filter="url(#shadow)">
+    <rect x="40" y="32" width="176" height="176" rx="44" fill="url(#smartmartBg)"/>
+    <rect x="54" y="46" width="148" height="148" rx="34" fill="white" fill-opacity="0.08"/>
+
+    <path d="M92 90C92 75.6406 103.641 64 118 64H168C175.732 64 182 70.268 182 78C182 85.732 175.732 92 168 92H122C117.582 92 114 95.5817 114 100C114 104.418 117.582 108 122 108H154C169.464 108 182 120.536 182 136C182 151.464 169.464 164 154 164H102C94.268 164 88 157.732 88 150C88 142.268 94.268 136 102 136H150C154.418 136 158 132.418 158 128C158 123.582 154.418 120 150 120H118C103.641 120 92 108.359 92 94V90Z" fill="white"/>
+
+    <path d="M154.69 62.8877C162.884 56.0617 176.67 56.0062 186.036 61.1274C185.125 70.6347 180.867 79.4336 172.672 86.2595C164.478 93.0855 153.256 96.3918 143.077 95.5576C143.988 86.0503 146.496 69.7136 154.69 62.8877Z" fill="url(#smartmartLeaf)"/>
+  </g>
+</svg>
